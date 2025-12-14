@@ -328,7 +328,7 @@ Each service exposes REST endpoints accessible via the API Gateway (port 8080) o
 
 ## 👤 Author
 
-**Pranshu Saraswat**  
+**Sharanya Sandeep**  
 BE Computer Science  
 Clinic Management System – Microservices Project
 
@@ -355,4 +355,4 @@ For issues and questions, please check:
 
 ---
 
-**Built with ❤️ using Spring Boot and Microservices Architecture**
+
